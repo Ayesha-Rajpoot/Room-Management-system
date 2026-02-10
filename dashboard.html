@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - LuxeStay</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar glass">
+        <div class="logo">
+            <a href="index.html" style="display:flex; align-items:center; gap:0.5rem;">
+                <i class="fas fa-hotel"></i> Luxe<span>Stay</span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#rooms">Rooms</a></li>
+            <li><a href="#" class="active">My Dashboard</a></li>
+        </ul>
+        <div class="nav-btn">
+            <a href="index.html" class="btn btn-outline"
+                style="border-color: var(--secondary-color); color: var(--secondary-color);">Logout</a>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <header style="margin-bottom: 3rem;">
+            <h1>My Bookings</h1>
+            <p class="text-muted">Manage your upcoming and past stays.</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card glass shine-effect">
+                <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                <div class="stat-info">
+                    <h3>2</h3>
+                    <p class="text-muted">Active Bookings</p>
+                </div>
+            </div>
+            <div class="stat-card glass">
+                <div class="stat-icon"><i class="fas fa-history"></i></div>
+                <div class="stat-info">
+                    <h3>5</h3>
+                    <p class="text-muted">Past Stays</p>
+                </div>
+            </div>
+            <div class="stat-card glass">
+                <div class="stat-icon"><i class="fas fa-star"></i></div>
+                <div class="stat-info">
+                    <h3>4.8</h3>
+                    <p class="text-muted">Avg Rating</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="booking-history glass" style="padding: 2rem;">
+            <h2 style="margin-bottom: 1.5rem;">Recent Bookings</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Room</th>
+                            <th>Check-In</th>
+                            <th>Check-Out</th>
+                            <th>Total Price</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#BK-7829</td>
+                            <td>Deluxe Ocean Suite</td>
+                            <td>Oct 24, 2024</td>
+                            <td>Oct 28, 2024</td>
+                            <td>$1,000</td>
+                            <td><span style="color: #4ade80;">Confirmed</span></td>
+                            <td><button class="btn btn-outline"
+                                    style="padding: 0.2rem 0.8rem; font-size: 0.8rem;">View</button></td>
+                        </tr>
+                        <tr>
+                            <td>#BK-9201</td>
+                            <td>Executive City View</td>
+                            <td>Nov 10, 2024</td>
+                            <td>Nov 12, 2024</td>
+                            <td>$600</td>
+                            <td><span style="color: #facc15;">Pending</span></td>
+                            <td><button class="btn btn-outline"
+                                    style="padding: 0.2rem 0.8rem; font-size: 0.8rem;">View</button></td>
+                        </tr>
+                        <tr>
+                            <td>#BK-5521</td>
+                            <td>Standard Room</td>
+                            <td>Sep 05, 2024</td>
+                            <td>Sep 07, 2024</td>
+                            <td>$300</td>
+                            <td><span style="color: var(--text-muted);">Completed</span></td>
+                            <td><button class="btn btn-outline"
+                                    style="padding: 0.2rem 0.8rem; font-size: 0.8rem;">Invoice</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

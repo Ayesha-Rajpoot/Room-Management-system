@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay | Premium Hotel Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="logo">
+            <i class="fas fa-hotel"></i> Luxe<span>Stay</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="dashboard.html">My Bookings</a></li>
+        </ul>
+        <div class="nav-btn">
+            <a href="login.html" class="btn btn-primary shine-effect">Login / Register</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Experience Luxury <br> Like Never <span>Before</span></h1>
+            <p>Discover the perfect blend of comfort, style, and elegance. Book your dream stay with us today.</p>
+            
+            <form class="search-container shine-effect">
+                <div class="form-group">
+                    <label>Check In</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Check Out</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select>
+                        <option>1 Person</option>
+                        <option>2 Persons</option>
+                        <option>3 Persons</option>
+                        <option>Family (4+)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <!-- Featured Rooms -->
+    <section id="rooms" class="rooms-section">
+        <h2 class="section-title">Featured Rooms</h2>
+        <p class="section-subtitle">Choose from our exclusive collection of premium suites.</p>
+
+        <div class="rooms-grid">
+            <!-- Room Card 1 -->
+            <div class="room-card glass">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop" alt="Deluxe Suite">
+                </div>
+                <div class="room-details">
+                    <h3>Deluxe Ocean Suite</h3>
+                    <div class="room-price">$250 <span>/ night</span></div>
+                    <div class="room-features">
+                        <span><i class="fas fa-bed"></i> 2 Beds</span>
+                        <span><i class="fas fa-wifi"></i> Free Wifi</span>
+                        <span><i class="fas fa-ruler-combined"></i> 45m²</span>
+                    </div>
+                    <p class="text-muted">Experience breathtaking ocean views in our spacious Deluxe Suite.</p>
+                    <br>
+                    <a href="login.html" class="btn btn-outline" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Room Card 2 -->
+            <div class="room-card glass">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1590490360182-f33db079502d?q=80&w=2067&auto=format&fit=crop" alt="Executive Suite">
+                </div>
+                <div class="room-details">
+                    <h3>Executive City View</h3>
+                    <div class="room-price">$300 <span>/ night</span></div>
+                    <div class="room-features">
+                        <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                        <span><i class="fas fa-briefcase"></i> Workspace</span>
+                        <span><i class="fas fa-ruler-combined"></i> 50m²</span>
+                    </div>
+                    <p class="text-muted">Perfect for business travelers, featuring a modern workspace and city views.</p>
+                    <br>
+                    <a href="login.html" class="btn btn-outline" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Room Card 3 -->
+            <div class="room-card glass">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop" alt="Presidential Suite">
+                </div>
+                <div class="room-details">
+                    <h3>Presidential Suite</h3>
+                    <div class="room-price">$550 <span>/ night</span></div>
+                    <div class="room-features">
+                        <span><i class="fas fa-bed"></i> 3 Beds</span>
+                        <span><i class="fas fa-spa"></i> Private Spa</span>
+                        <span><i class="fas fa-ruler-combined"></i> 120m²</span>
+                    </div>
+                    <p class="text-muted">The ultimate luxury experience with a private spa and panoramic views.</p>
+                    <br>
+                    <a href="login.html" class="btn btn-outline" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="padding: 5rem 5%; text-align: center;">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">We provide top-notch services to ensure your comfortable stay.</p>
+        
+        <div class="rooms-grid">
+            <div class="room-card glass" style="padding: 2rem;">
+                <i class="fas fa-utensils" style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                <h3>Fine Dining</h3>
+                <p class="text-muted">World-class chefs preparing exquisite international cuisines.</p>
+            </div>
+            <div class="room-card glass" style="padding: 2rem;">
+                <i class="fas fa-swimmer" style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                <h3>Infinity Pool</h3>
+                <p class="text-muted">Relax in our temperature-controlled infinity pool.</p>
+            </div>
+            <div class="room-card glass" style="padding: 2rem;">
+                <i class="fas fa-concierge-bell" style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                <h3>24/7 Concierge</h3>
+                <p class="text-muted">Always available to assist you with any request.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+            <i class="fas fa-hotel"></i> Luxe<span>Stay</span>
+        </div>
+        <p class="text-muted">&copy; 2024 LuxeStay Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
